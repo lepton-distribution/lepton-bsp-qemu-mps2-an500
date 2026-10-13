@@ -1,0 +1,27 @@
+{
+  "nom": "qemu-mps2-an500",
+  "type": "bsp",
+  "version": "1.0.0",
+  "description": "Machine QEMU mps2-an500 (Cortex-M7, 25 MHz) : UART CMSDK ttys0 (console) et ttys1, Ethernet LAN9118 eth0 à 0xA0000000.",
+  "destination": "kernel/dev/bsp/qemu-mps2-an500",
+  "bibliotheque": "bsp",
+  "famille": "qemu-mps2",
+  "coeur": "cortex-m7",
+  "mcu": "ARMCM7",
+  "frequence_cpu": 25000000,
+  "entete_config_noyau": "include/user_kernel_mkconf.h",
+  "script_liens": "ld/mem_qemu-mps2-an500.ld",
+  "demarrage": [
+    "qemu_mps2_board.c"
+  ],
+  "qemu": {
+    "machine": "mps2-an500"
+  },
+  "compilation": {
+    "publique": {
+      "definitions": [
+        "__KERNEL_CPU_DEVICE_NAME=\"cortexM7-qemu-mps2-an500\""
+      ]
+    }
+  }
+}
