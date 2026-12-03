@@ -7,4 +7,4 @@ set(LEPTON_BOARD_UNAME_MACHINE cortexM7-qemu-mps2-an500)   # __KERNEL_CPU_DEVICE
 set(LEPTON_NET_TEST_HOST_IP 192.168.100.1)
 set(LEPTON_NET_TEST_GUEST_IP 192.168.100.2)
 set(LEPTON_NET_TEST_FTP_FILE /usr/etc/.boot)
-set(LEPTON_NET_TEST_FTP_REFERENCE sys/user/tauon-basic/etc/qemu-mps2/.boot)
+set(LEPTON_NET_TEST_FTP_REFERENCE sys/user/lepton-basic/etc/qemu-mps2/.boot)
